@@ -26,17 +26,20 @@ const AboutSection = () => {
             {
               icon: Target,
               title: "Professional Summary",
-              description: `Software Engineering student at United States International University-Africa (USIU-A) and Mastercard Foundation Scholar with a strong interest in 
+              description: `
+
+A motivated Software Engineering graduate with practical experience in teaching, ICT support, web development and digital learning initiatives. Experienced in supporting teachers and students, facilitating learning activities, troubleshooting technical challenges and developing technology-based solutions. Passionate about leveraging digital technologies to improve access to quality education, strengthen digital literacy and empower learners in refugee and host communities. Possesses strong communication, mentoring, teamwork and problem-solving skills.`,
+              /*description: `Software Engineering student at United States International University-Africa (USIU-A) and Mastercard Foundation Scholar with a strong interest in 
 full-stack web development. Experienced in building scalable applications 
 using React, Node.js, and MongoDB. Passionate about solving real-world 
 problems through technology and creating responsive, user-focused digital 
-products.`,
+products.`,*/
             },
             {
               icon: GraduationCap,
               title: "Education",
               description: `Bachelor's Degree in Software Engineering at United States International 
-University-Africa (USIU-A), Nairobi. Current GPA: 3.719/4.0. Relevant coursework 
+University-Africa (USIU-A), Nairobi. Current GPA: 3.717/4.0. Relevant coursework 
 includes: Object-Oriented Programming, Data Structures, Web Development, 
 and Software Engineering Principles. Expected graduation: September 2026.`,
             },

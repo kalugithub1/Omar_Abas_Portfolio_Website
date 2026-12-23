@@ -56,7 +56,7 @@ const HeroSection = () => {
                 View Projects
               </a>
 
-              <a
+              {/*<a
                 href="https://omarabas.netlify.app/Omar_Abas_Omar_CV.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -66,6 +66,7 @@ const HeroSection = () => {
                 <Download size={16} />
                 Download CV
               </a>
+              */}
             </div>
 
             <div className="flex items-center gap-4">

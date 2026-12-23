@@ -26,6 +26,20 @@ const experiences = [
       "Optimized the site for performance and cross-device compatibility.",
     ],
   },
+
+  {
+    type: "work",
+    title: "Chemistry Teacher & Laboratory Technician",
+    organization: "Vision Secondary School",
+    period: "April 2020 - August 2022",
+    points: [
+      "Delivered engaging Chemistry instruction, tailoring lessons to diverse learning needs to ensure every student achieved strong conceptual understanding.",
+      "Managed end-to-end laboratory preparation, sourcing, organizing, and setting up required materials and equipment prior to practical classes.",
+      "Provided hands-on technical support to teachers and students during lab sessions, guiding proper equipment usage and troubleshooting issues in real time.",
+      "Enforced laboratory safety and compliance by ensuring students consistently followed established experimental procedures and safety guidelines.",
+      "Co-led STEM and co-curricular initiatives alongside the Head of the Mathematics and Science Department, organizing school-wide activities including the S.T.E.M. Symposium.",
+    ],
+  },
 ];
 
 const ExperienceSection = () => {

@@ -5,7 +5,7 @@ import swiftstayImg from "@/assets/swiftstay.png";
 import foodbankImg from "@/assets/foodbank.png";
 import atvImg from "@/assets/atv.png";
 import portfolioImg from "@/assets/portfolio.png";
-import todolistImg from "@/assets/todolist.png";
+import luminaraImg from "@/assets/luminara.png";
 import calculatorImg from "@/assets/calculator.png";
 
 const projects = [
@@ -30,13 +30,23 @@ const projects = [
     featured: true,
   },
   {
-    title: "African Transformative Voice",
+    title: "African Transformative Voice CBO",
     description:
       "A responsive website for a refugee-led organization, showcasing their programs, vision, mission, and services with enhanced accessibility.",
     image: atvImg,
     tags: ["React", "Node.js", "JavaScript", "TypeScript"],
     liveUrl: "https://africantransformativevoice.netlify.app/",
     githubUrl: "https://github.com/kalugithub1/African-Transformative-Voice-",
+    featured: true,
+  },
+  {
+    title: "The Luminara Alliance CBO",
+    description:
+      "A responsive website for a refugee-led organization, showcasing their programs, vision, mission, and services with enhanced accessibility.",
+    image: luminaraImg,
+    tags: ["React", "Node.js", "JavaScript", "TypeScript"],
+    liveUrl: "https://luminaraalliance.org/",
+    githubUrl: "https://github.com/kalugithub1/luminara-alliance",
     featured: true,
   },
   {
@@ -48,27 +58,6 @@ const projects = [
     liveUrl: "https://omarabas.netlify.app/",
     githubUrl: "https://github.com/kalugithub1/Omar_Abas_Portfolio_Website",
     featured: true,
-  },
-  {
-    title: "Todo List App",
-    description:
-      "A dynamic to-do list application allowing users to add, edit, and delete tasks while practicing DOM manipulation.",
-    image: todolistImg,
-    tags: ["HTML", "CSS", "JavaScript"],
-    liveUrl: "https://omarabastodolist.netlify.app/",
-    githubUrl: "https://github.com/kalugithub1/TO-DO-LIST-/tree/main/ToDo-List",
-    featured: true,
-  },
-  {
-    title: "Online Calculator",
-    description:
-      "A fully functional online calculator built to enhance problem-solving skills and improve UI design experience.",
-    image: calculatorImg,
-    tags: ["HTML", "CSS", "JavaScript"],
-    liveUrl: "https://omaronlinecalculator.netlify.app/",
-    githubUrl:
-      "https://github.com/kalugithub1/Online-calculator/tree/main/calculator",
-    featured: false,
   },
 ];
 
