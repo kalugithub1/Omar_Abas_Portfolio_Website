@@ -104,7 +104,18 @@ const ProjectsSection = () => {
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/5 transition-colors duration-300" />
+
+                  {(project.liveUrl || project.githubUrl) && (
+                    <a
+                      href={project.liveUrl || project.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="absolute inset-0 z-10 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary"
+                      aria-label={`Open ${project.title} ${project.liveUrl ? "website" : "source code"}`}
+                    />
+                  )}
                 </div>
+
                 <div className="p-6">
                   <div className="flex items-start justify-between mb-3">
                     <h3 className="text-xl font-semibold text-foreground">
